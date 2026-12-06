@@ -40,25 +40,26 @@ switch2.
 
 
 Direct connection: CIRCUIT DIAGRAM: 
-<img width="222" height="371" alt="Screenshot 2026-10-25 152024" src="https://github.com/user-attachments/assets/bf382b49-4277-487d-b886-ba6e66c0ac0f" />
+<img width="1539" height="782" alt="beee 3 1" src="https://github.com/user-attachments/assets/bb8e9e60-ff05-44c2-8d1a-7dacf21e63d0" />
 
 Tabulation:1
-<img width="188" height="310" alt="Screenshot 2026-10-25 152059" src="https://github.com/user-attachments/assets/cbad5262-8dfe-4ee8-a40d-0c8c117e409e" />
+<img width="1091" height="811" alt="beee 3 2" src="https://github.com/user-attachments/assets/77715c76-b2e1-4af4-bc33-8adb96c8577a" />
 
 
-	
 Cross connection: CIRCUIT DIAGRAM:
-<img width="520" height="292" alt="Screenshot 2026-10-25 152044" src="https://github.com/user-attachments/assets/29bbd0da-82c0-4368-a2ab-821cf067c8c7" />
+<img width="1311" height="856" alt="beee 3 4" src="https://github.com/user-attachments/assets/6325617b-f605-4c2a-815b-13c3de98ba68" />
 
 
 Tabulation:2
-<img width="507" height="267" alt="Screenshot 2026-10-25 152110" src="https://github.com/user-attachments/assets/8f17323b-4674-4b86-8b68-4837d5d728a3" />
-
+<img width="1033" height="1024" alt="beee 3 5" src="https://github.com/user-attachments/assets/8d4be516-1153-42ed-9005-d5ad7c094899" />
 
 RESULT:
-<img width="1081" height="664" alt="Screenshot 2026-10-24 213554" src="https://github.com/user-attachments/assets/61bc5d21-8cb0-4795-ae2a-74635d1c6a86" />
-<img width="1180" height="827" alt="Screenshot 2026-10-24 212731" src="https://github.com/user-attachments/assets/55d33f36-3d9f-4f8f-b74b-5eba7f8a639c" />
-<img width="1178" height="823" alt="Screenshot 2026-10-24 213131" src="https://github.com/user-attachments/assets/25529e92-f2fa-453f-aab8-17549c02e6a1" />
-<img width="1064" height="752" alt="Screenshot 2026-10-24 213701" src="https://github.com/user-attachments/assets/41a79ac1-d073-4329-bb8a-8680f0741d44" />
+DIRECT CONNECTION:
+<img width="1081" height="664" alt="image" src="https://github.com/user-attachments/assets/b0673da9-4d11-4360-8fe2-f62f6be7cbdf" />
+
+CROSS CONNECTION:
+<img width="1064" height="752" alt="image" src="https://github.com/user-attachments/assets/1c570cb6-0cd3-42e8-b1ea-38a0f226ee7a" />
+
+
 
 Thus the staircase wiring is connected and tested.
